@@ -14,7 +14,7 @@ Built as my capstone project (EP-491) at Berklee College of Music. Working title
 
 ## Download
 
-Download **`Timbrelator.Beta.v0.1.amxd`** from the [latest release](https://github.com/rjlmao/Timbrelator/releases/latest), or get it on [Gumroad](https://rjhj.gumroad.com/l/timbrelator).
+Download **`Timbrelator.Beta.v0.1.amxd`** from the [latest release](https://github.com/rdicello/Timbrelator/releases/latest), or get it on [Gumroad](https://rjhj.gumroad.com/l/timbrelator).
 
 ## Requirements
 
@@ -81,7 +81,7 @@ The model captures the general character of a sound, but the match isn't exact. 
 
 ## Source code
 
-> **Just want to use Timbrelator?** You don't need anything in this section. Download the `.amxd` from the [latest release](https://github.com/rjlmao/Timbrelator/releases/latest) and drag it into Live. This section is for people who want to read or rebuild the code.
+> **Just want to use Timbrelator?** You don't need anything in this section. Download the `.amxd` from the [latest release](https://github.com/rdicello/Timbrelator/releases/latest) and drag it into Live. This section is for people who want to read or rebuild the code.
 
 ```
 source/
@@ -102,5 +102,5 @@ Trained weights and the training dataset aren't included.
 
 © 2026 RJ DiCello. Free to use in your music, commercial or not. Please don't redistribute, resell or rebrand the device. The source code is here to read and learn from, not to reuse in other products.
 
-Includes ONNX Runtime (MIT License). See THIRD_PARTY_NOTICES.txt in the [release](https://github.com/rjlmao/Timbrelator/releases/latest).
+Includes ONNX Runtime (MIT License). See THIRD_PARTY_NOTICES.txt in the [release](https://github.com/rdicello/Timbrelator/releases/latest).
 Not affiliated with or endorsed by Ableton or Cycling '74.
