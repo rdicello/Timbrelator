@@ -1,0 +1,35 @@
+{
+  "continuous": [
+    "Tone",
+    "Time",
+    "Ae Attack",
+    "Ae Decay",
+    "Ae Sustain",
+    "Ae Release",
+    "B Fine",
+    "Osc-B Level",
+    "Osc-B Feedb",
+    "Be Attack",
+    "Be Decay",
+    "Be Sustain",
+    "Be Release",
+    "Pe Amount",
+    "LFO Amt",
+    "LFO Rate"
+  ],
+  "categorical": [
+    "Transpose",
+    "Osc-A Wave",
+    "Osc-B Wave",
+    "B Coarse"
+  ],
+  "category_sizes": [
+    7,
+    21,
+    21,
+    7
+  ],
+  "sr": 44100,
+  "n_fft": 4096,
+  "hop": 512
+}
