@@ -50,7 +50,7 @@ Timbrelator sets 20 Operator parameters.
 
 ## How it works
 
-1. **Training data:** a Max for Live device randomized Operator and recorded each result, saving the audio and the settings that made it. The model was trained on 50,000+ of these patches.
+1. **Training data:** a Max for Live device randomized Operator and recorded each result, saving the audio and the settings that made it. The model was trained on nearly 900,000 of these patches.
 2. **Picture of the sound:** each sample is turned into a mel spectrogram, an image of which frequencies are loud over time.
 3. **Learning:** a convolutional neural network (CNN) learned to predict the Operator settings from those images.
 4. **In the device:** your sample goes through the same steps, the network predicts the settings, and Timbrelator builds variations around that prediction.
