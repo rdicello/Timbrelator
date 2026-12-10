@@ -6,9 +6,9 @@ Timbrelator is a Max for Live device. Drop in a sample, and a trained neural net
 
 ![Timbrelator device in Ableton Live](docs/screenshot.png)
 
-▶️ **[Watch the demo video](https://www.youtube.com/watch?v=QD_cjUnXIac)**
+**[Watch the demo video](https://www.youtube.com/watch?v=QD_cjUnXIac)**
 
-[![Timbrelator demo video](https://img.youtube.com/vi/QD_cjUnXIac/hqdefault.jpg)](https://www.youtube.com/watch?v=QD_cjUnXIac)
+[![Timbrelator demo video](https://youtube.com/vi/QD_cjUnXIac/hqdefault.jpg)](https://www.youtube.com/watch?v=QD_cjUnXIac)
 
 Built as my capstone project (EP-491) at Berklee College of Music. Working title: *Audio Recreator*.
 
