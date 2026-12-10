@@ -2,13 +2,13 @@
 
 **Turn any sound into an Ableton Operator patch.**
 
+**Dataset: 1,034,260 generated Operator patches** (899,774 + 134,486), each saved as audio plus the settings that made it.
+
 Timbrelator is a Max for Live device. Drop in a sample, and a trained neural network estimates the Operator settings that recreate it. It then generates a set of variations you can morph through with a single macro.
 
 ![Timbrelator device in Ableton Live](docs/screenshot.png)
 
 **[Watch the demo video](https://www.youtube.com/watch?v=QD_cjUnXIac)**
-
-[![Timbrelator demo video](https://youtube.com/vi/QD_cjUnXIac/hqdefault.jpg)](https://www.youtube.com/watch?v=QD_cjUnXIac)
 
 Built as my capstone project (EP-491) at Berklee College of Music. Working title: *Audio Recreator*.
 
@@ -50,7 +50,7 @@ Timbrelator sets 20 Operator parameters.
 
 ## How it works
 
-1. **Training data:** a Max for Live device randomized Operator and recorded each result, saving the audio and the settings that made it. The model was trained on nearly 900,000 of these patches.
+1. **Training data:** a Max for Live device randomized Operator and recorded each result, saving the audio and the settings that made it. 1,034,260 patches were generated in total, across two collections (899,774 + 134,486).
 2. **Picture of the sound:** each sample is turned into a mel spectrogram, an image of which frequencies are loud over time.
 3. **Learning:** a convolutional neural network (CNN) learned to predict the Operator settings from those images.
 4. **In the device:** your sample goes through the same steps, the network predicts the settings, and Timbrelator builds variations around that prediction.
