@@ -81,6 +81,8 @@ The model captures the general character of a sound, but the match isn't exact. 
 
 ## Source code
 
+> **Just want to use Timbrelator?** You don't need anything in this section. Download the `.amxd` from the [latest release](https://github.com/rjlmao/Timbrelator/releases/latest) and drag it into Live. This section is for people who want to read or rebuild the code.
+
 ```
 source/
   max/            Max for Live device (editable, unfrozen), patches and Live API scripts
